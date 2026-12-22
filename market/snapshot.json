@@ -1,0 +1,46 @@
+{
+  "mint": "CC1mPDkyxeTv4M9t11aq3Uq4EoYFsZqJyWZ9Sayi5KaA",
+  "pool": "GnbQD2fgX3bHZ3Hky7g87TrLSbsHPWjS7CG327SwWdKY",
+  "quoteMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+  "observedAt": 1797973289700,
+  "totalSupply": "10000000000",
+  "slot": 484741798,
+  "allocation": {
+    "initialTreasuryAccount": "8999999995",
+    "initialParticipantAccount": "1000000000",
+    "poolVault": "4.995018",
+    "otherAccounts": "0.004982"
+  },
+  "poolSource": "Solana",
+  "spotUsdt": 1.0020009999995338,
+  "usdtUsd": 0.99885,
+  "fxSource": "Coinbase",
+  "referenceUsd": 1.0008486988495344,
+  "vaultUsdt": "5.005",
+  "activeUsdt": 5.005,
+  "sales": [
+    {
+      "brflh": "0.1",
+      "usdt": "0.097987"
+    },
+    {
+      "brflh": "1",
+      "usdt": "0.832773"
+    },
+    {
+      "brflh": "10",
+      "usdt": "3.329433"
+    },
+    {
+      "brflh": "100",
+      "usdt": "4.754975"
+    }
+  ],
+  "history": [
+    {
+      "time": 1797814800,
+      "close": 1.0017334538794638,
+      "volume": 0.004990636067227489
+    }
+  ]
+}

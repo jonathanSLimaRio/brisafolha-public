@@ -1,0 +1,17 @@
+{
+  "name": "Brisafolha",
+  "symbol": "BRFLH",
+  "description": "Independent fungible token on Solana. Initial supply of 10 billion BRFLH with no further issuance. The initial allocation is 90% treasury and 10% to a project participant. No collateral, currency peg, guaranteed redemption or guaranteed market value.",
+  "image": "https://brisafolha-cc1mpdky.vercel.app/brflh-a836cfa18f3ee670cca99384cf72b4fe8f3ed5e1e781f7aaebe812e93ce84052.png",
+  "mint": "CC1mPDkyxeTv4M9t11aq3Uq4EoYFsZqJyWZ9Sayi5KaA",
+  "decimals": 6,
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://brisafolha-cc1mpdky.vercel.app/brflh-a836cfa18f3ee670cca99384cf72b4fe8f3ed5e1e781f7aaebe812e93ce84052.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
